@@ -19,8 +19,7 @@ CPU measurements: Apple M4, 24 GiB RAM, MATLAB R2026b; 30 warm trials with rotat
 
 https://github.com/user-attachments/assets/9eea10c8-f845-446c-a15b-13fdcc2e1098
 
-- [Download English walkthrough (MP4)](https://github.com/yaesungseo/armtd-fpga-vertex-screening/raw/refs/heads/main/media/walkthrough_en.mp4)
-- [English transcript](media/narration_en.txt)
+[Download English walkthrough (MP4)](media/walkthrough_en.mp4)
 
 The video walks through a two-parameter, two-row example: broadcast coefficients, choose add/subtract using dependency masks, accumulate each row, retain the maximum residual, and produce keep flags. It is an explanatory animation, not a recording of FPGA execution. The final example margins are `[1, 2, -1, -2]`; vertices 2 and 3 are flagged. Use the player above to watch directly in this README, or download the MP4 using the link.
 
