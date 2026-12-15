@@ -16,7 +16,8 @@ CPU measurements: Apple M4, 24 GiB RAM, MATLAB R2026b; 30 warm trials with rotat
 
 ## Watch the code walkthrough
 
-https://github.com/user-attachments/assets/7af8014f-ac6b-4777-a06d-233f2a9ccfc1
+
+https://github.com/user-attachments/assets/9eea10c8-f845-446c-a15b-13fdcc2e1098
 
 - [Download English walkthrough (MP4)](https://github.com/yaesungseo/armtd-fpga-vertex-screening/raw/refs/heads/main/media/walkthrough_en.mp4)
 - [English transcript](media/narration_en.txt)
